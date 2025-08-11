@@ -1,0 +1,1 @@
+This is a practice word count exercise. The objective is to write a code that will count the number of words in this text file.

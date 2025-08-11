@@ -1,0 +1,6 @@
+12 is not prime
+15 is not prime
+25 is not prime
+75 is not prime
+13 is prime
+22 is not prime
